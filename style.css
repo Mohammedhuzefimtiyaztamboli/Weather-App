@@ -1,0 +1,85 @@
+*{margin:0;padding:0;font-family:Segoe UI;}
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(120deg,#667eea,#764ba2);
+  transition:0.5s;
+}
+body.dark{
+  background:linear-gradient(120deg,#0f172a,#020617);
+}
+
+.app{
+  width:380px;
+  padding:20px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(12px);
+  color:white;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.search{
+  display:flex;
+  gap:10px;
+  margin:15px 0;
+}
+.search input{
+  flex:1;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+}
+.search button{
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:#00c6ff;
+}
+
+.card{text-align:center;display:none;}
+.card img{width:90px;}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+.grid div{
+  background:rgba(255,255,255,0.2);
+  padding:10px;
+  border-radius:10px;
+}
+
+.forecast{
+  display:flex;
+  overflow-x:auto;
+  gap:10px;
+  margin-top:15px;
+}
+.day{
+  min-width:90px;
+  background:rgba(255,255,255,0.2);
+  padding:10px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.loader{
+  width:40px;
+  height:40px;
+  border:5px solid white;
+  border-top:5px solid transparent;
+  border-radius:50%;
+  margin:20px auto;
+  animation:spin 1s linear infinite;
+  display:none;
+}
+@keyframes spin{100%{transform:rotate(360deg)}}

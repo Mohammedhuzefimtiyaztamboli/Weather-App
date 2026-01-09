@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather App | SyntexHub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="top">
+    <h1>🌤 Weather</h1>
+    <button id="modeToggle">🌙</button>
+  </div>
+
+  <div class="search">
+    <input id="cityInput" placeholder="Enter city eg: pune,in">
+    <button onclick="getWeather()">Search</button>
+    <button onclick="getLocation()">📍</button>
+  </div>
+
+  <div class="loader" id="loader"></div>
+
+  <div class="card" id="weatherCard">
+    <h2 id="cityName"></h2>
+    <img id="weatherIcon">
+    <h1 id="temperature"></h1>
+    <p id="description"></p>
+
+    <div class="grid">
+      <div>Feels<br><span id="feels"></span></div>
+      <div>Humidity<br><span id="humidity"></span></div>
+      <div>Pressure<br><span id="pressure"></span></div>
+      <div>Wind<br><span id="wind"></span></div>
+    </div>
+  </div>
+
+  <h3>5-Day Forecast</h3>
+  <div class="forecast" id="forecast"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
